@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Movie Rating Website</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎬 MovieHub</h1>
+
+<input 
+type="text" 
+id="search"
+placeholder="Search movies..."
+onkeyup="searchMovie()"
+>
+
+</header>
+
+
+<div class="movie-container">
+
+
+<div class="movie-card">
+
+<img src="images/inception.jpg">
+
+<h3>Inception</h3>
+
+<p>Genre: Sci-Fi</p>
+
+<p>Year: 2010</p>
+
+<div class="rating">
+
+<span onclick="rateMovie('Inception',1)">⭐</span>
+<span onclick="rateMovie('Inception',2)">⭐</span>
+<span onclick="rateMovie('Inception',3)">⭐</span>
+<span onclick="rateMovie('Inception',4)">⭐</span>
+<span onclick="rateMovie('Inception',5)">⭐</span>
+
+</div>
+
+</div>
+
+
+
+<div class="movie-card">
+
+<img src="images/avatar.jpeg">
+
+<h3>Avatar</h3>
+
+<p>Genre: Action</p>
+
+<p>Year: 2009</p>
+
+<div class="rating">
+
+<span onclick="rateMovie('Avatar',1)">⭐</span>
+<span onclick="rateMovie('Avatar',2)">⭐</span>
+<span onclick="rateMovie('Avatar',3)">⭐</span>
+<span onclick="rateMovie('Avatar',4)">⭐</span>
+<span onclick="rateMovie('Avatar',5)">⭐</span>
+
+</div>
+
+</div>
+
+
+
+<div class="movie-card">
+
+<img src="images/interstellar.jpg">
+
+<h3>Interstellar</h3>
+
+<p>Genre: Sci-Fi</p>
+
+<p>Year: 2014</p>
+
+<div class="rating">
+
+<span onclick="rateMovie('Interstellar',1)">⭐</span>
+<span onclick="rateMovie('Interstellar',2)">⭐</span>
+<span onclick="rateMovie('Interstellar',3)">⭐</span>
+<span onclick="rateMovie('Interstellar',4)">⭐</span>
+<span onclick="rateMovie('Interstellar',5)">⭐</span>
+
+</div>
+
+</div>
+
+<div class="movie-card">
+
+<img src="images/dark.jpg"
+<h3>The Darl Night</h3>
+
+<p>Genre: Action</p>
+
+<p>Year: 2008</p>
+
+<div class="rating">
+
+<span onclick="rateMovie('The Dark Night',1)">⭐</span>
+<span onclick="rateMovie('The Darl Night',2)">⭐</span>
+<span onclick="rateMovie('The Darl Night',3)">⭐</span>
+<span onclick="rateMovie('The Darl Night',4)">⭐</span>
+<span onclick="rateMovie('The Darl Night',5)">⭐</span>
+
+</div>
+
+</div>
+
+<div class="movie-card">
+
+<img src="images/avengers.jpg">
+
+<h3>Avengers: Endgame</h3>
+
+<p>Genre: Action / Adventure</p>
+
+<p>Year: 2019</p>
+
+<div class="rating">
+<span onclick="rateMovie('Avengers Endgame',1)">⭐</span>
+<span onclick="rateMovie('Avengers Endgame',2)">⭐</span>
+<span onclick="rateMovie('Avengers Endgame',3)">⭐</span>
+<span onclick="rateMovie('Avengers Endgame',4)">⭐</span>
+<span onclick="rateMovie('Avengers Endgame',5)">⭐</span>
+</div>
+
+</div>
+
+
+<div class="movie-card">
+
+<img src="images/kerala.jpg">
+
+<h3>Kerala Story 2</h3>
+
+<p>Genre: Drama / Thriller</p>
+
+<p>Year: 2026</p>
+
+<div class="rating">
+
+<span onclick="rateMovie('Kerala Story 2',1)">⭐</span>
+<span onclick="rateMovie('Kerala Story 2',2)">⭐</span>
+<span onclick="rateMovie('Kerala Story 2',3)">⭐</span>
+<span onclick="rateMovie('Kerala Story 2',4)">⭐</span>
+<span onclick="rateMovie('Kerala Story 2',5)">⭐</span>
+
+</div>
+
+</div>
+
+<div class="movie-card">
+
+<img src="images/titanic.jpg">
+
+<h3>Titanic</h3>
+
+<p>Genre: Romance / Drama</p>
+
+<p>Year: 1997</p>
+
+<div class="rating">
+<span onclick="rateMovie('Titanic',1)">⭐</span>
+<span onclick="rateMovie('Titanic',2)">⭐</span>
+<span onclick="rateMovie('Titanic',3)">⭐</span>
+<span onclick="rateMovie('Titanic',4)">⭐</span>
+<span onclick="rateMovie('Titanic',5)">⭐</span>
+</div>
+
+</div>
+<div class="movie-card">
+
+<img src="images/joker.jpg">
+
+<h3>Joker</h3>
+
+<p>Genre: Crime / Drama</p>
+
+<p>Year: 2019</p>
+
+<div class="rating">
+<span onclick="rateMovie('Joker',1)">⭐</span>
+<span onclick="rateMovie('Joker',2)">⭐</span>
+<span onclick="rateMovie('Joker',3)">⭐</span>
+<span onclick="rateMovie('Joker',4)">⭐</span>
+<span onclick="rateMovie('Joker',5)">⭐</span>
+</div>
+
+</div>
+
+<div class="movie-card">
+
+<img src="images/border.jpg">
+
+<h3>Border 2</h3>
+
+<p>Genre: Action</p>
+
+<p>Year: 2026</p>
+
+<div class="rating">
+
+<span onclick="rateMovie('Border 2',1)">⭐</span>
+<span onclick="rateMovie('Border 2',2)">⭐</span>
+<span onclick="rateMovie('Border 2',3)">⭐</span>
+<span onclick="rateMovie('Border 2',4)">⭐</span>
+<span onclick="rateMovie('Border 2',5)">⭐</span>
+
+</div>
+
+</div>
+<div class="movie-card">
+
+<img src="images/spider.jpg">
+
+<h3>Spider-Man: No Way Home</h3>
+
+<p>Genre: Action / Adventure</p>
+
+<p>Year: 2021</p>
+
+<div class="rating">
+<span onclick="rateMovie('Spiderman',1)">⭐</span>
+<span onclick="rateMovie('Spiderman',2)">⭐</span>
+<span onclick="rateMovie('Spiderman',3)">⭐</span>
+<span onclick="rateMovie('Spiderman',4)">⭐</span>
+<span onclick="rateMovie('Spiderman',5)">⭐</span>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

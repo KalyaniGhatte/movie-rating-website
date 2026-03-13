@@ -1,0 +1,98 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:linear-gradient(135deg,#141414,#000000);
+color:white;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:black;
+box-shadow:0 3px 10px rgba(0,0,0,0.5);
+}
+
+header h1{
+color:#e50914;
+}
+
+#search{
+padding:10px;
+border-radius:5px;
+border:none;
+width:220px;
+}
+
+/* MOVIE GRID */
+
+.movie-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+padding:40px;
+}
+
+/* CARD */
+
+.movie-card{
+background:#1c1c1c;
+border-radius:10px;
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.movie-card:hover{
+transform:scale(1.07);
+}
+
+/* IMAGE */
+
+.movie-card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+/* TEXT */
+
+.movie-card h3{
+margin:10px 0;
+}
+
+.movie-card p{
+margin:3px 0;
+color:#bbb;
+}
+
+/* RATING */
+
+.rating{
+margin:10px 0;
+}
+
+.rating span{
+font-size:24px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.rating span:hover{
+color:gold;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+}
